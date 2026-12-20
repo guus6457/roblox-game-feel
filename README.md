@@ -8,13 +8,17 @@ Use it with any [agent that supports skills](https://github.com/vercel-labs/skil
 
 ## Quick start
 
+**Prefer to review the instructions first?** [Read the exact skill snapshot](https://github.com/guus6457/roblox-game-feel/blob/cc8019131f67ee97137ebf053e2707cc29c81e98/SKILL.md) and copy its contents into your assistant or save it as `SKILL.md` for [manual installation](#installation-options). This works without running a package installer.
+
+The command below runs the [Skills CLI](https://github.com/vercel-labs/skills) and downloads the current version from this community-maintained repository. It can change as new commits are published. The skill itself is written guidance and requires no runtime downloads.
+
 With [Node.js](https://nodejs.org/) 22.20 or newer installed, open a terminal in your project folder and run
 
 ```bash
 npx skills add guus6457/roblox-game-feel
 ```
 
-Choose your agent when prompted. The [Skills CLI](https://github.com/vercel-labs/skills) installs the skill in the current project by default. Add `-g` to make it available across your projects.
+Choose your agent when prompted. The CLI installs the skill in the current project by default. Add `-g` to make it available across your projects.
 
 ### Use it in an AI chat
 
