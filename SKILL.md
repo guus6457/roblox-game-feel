@@ -7,6 +7,10 @@ description: Design or review player feedback in Roblox games. Use for Luau game
 
 Finish the sentence “After I ___, I should know ___.” Identify where the player is looking and what they must do next. Keep that area readable throughout the effect.
 
+## Work with the available context
+
+Use the project files or excerpts the user provides. In a chat without project access, ask for the relevant event handler only if it would change the advice. A design review can start from a description of the action. This skill is self-contained and requires no external downloads at runtime.
+
 ## Trace the action
 
 For an existing project, follow the input through the local response, the authoritative result, the visible outcome, and cleanup. Find the event and the code that owns each stage. Distinguish observed behavior from assumptions. If the user wants design advice only, give a concrete recommendation without editing their project.
