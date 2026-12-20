@@ -2,7 +2,7 @@
 
 An agent skill for making Roblox controls feel responsive, combat easier to read, and camera motion more comfortable.
 
-Use it with **Codex**, **Claude Code**, **Cursor**, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). You can also read [the design checklist](SKILL.md) on its own.
+Use it with any [agent that supports skills](https://github.com/vercel-labs/skills/blob/main/docs/agents.md), share the instructions in an AI chat, or read [the design checklist](SKILL.md) yourself.
 
 ## Quick start
 
@@ -14,14 +14,19 @@ npx skills add guus6457/roblox-game-feel
 
 Choose your agent when prompted. The [Skills CLI](https://github.com/vercel-labs/skills) installs the skill in the current project by default. Add `-g` to make it available across your projects.
 
-### Try it in Codex
+### Use it in an AI chat
 
-Open the project in Codex and paste this prompt. If the skill doesn't appear, restart Codex.
+If your assistant doesn't support skill installation, attach [SKILL.md](SKILL.md) or paste its contents into the conversation. Include the relevant code or describe what happens in your game.
+
+## Try it
+
+With the skill installed or shared, try this prompt in your preferred assistant.
 
 ```text
-$roblox-game-feel Review my landing feedback. Players sometimes think they
-can jump again while still in the air. Suggest the smallest change that
-clarifies contact. Leave the movement physics alone.
+Use the roblox-game-feel skill to review my landing feedback.
+Players sometimes think they can jump again while still in the air.
+Suggest the smallest change that clarifies contact.
+Leave the movement physics alone.
 ```
 
 A useful review identifies the event that restores jumping, explains where the landing cue should play, and suggests a test on a moving platform. Try the same landing with sound muted. Can you still tell when you can jump again?
@@ -35,44 +40,15 @@ A useful review identifies the event that restores jumping, explains where the l
 | Fix camera drift | Trace what happens when the player respawns halfway through a camera shake. Check that the view resets. |
 | Reduce motion | Keep the important cues in a reward reveal when camera motion and flashes are disabled. |
 
-## Other ways to install
+## Installation options
 
-<details>
-<summary>Install for a specific agent</summary>
-
-**Codex**
-
-```bash
-npx skills add guus6457/roblox-game-feel --skill roblox-game-feel -a codex
-```
-
-**Claude Code**
-
-```bash
-npx skills add guus6457/roblox-game-feel --skill roblox-game-feel -a claude-code
-```
-
-</details>
-
-<details>
-<summary>Install in Codex without Node.js</summary>
-
-Ask Codex to install the skill directly.
-
-```text
-$skill-installer Install the skill at the root of https://github.com/guus6457/roblox-game-feel
-```
-
-For a manual install, copy [SKILL.md](SKILL.md) to one of the following locations.
-
-| Scope | File path |
+| Goal | Command |
 | --- | --- |
-| Current project | `.agents/skills/roblox-game-feel/SKILL.md` |
-| Personal | `~/.agents/skills/roblox-game-feel/SKILL.md` |
+| Preview the skill before installing | `npx skills add guus6457/roblox-game-feel --list` |
+| Install for the current project | `npx skills add guus6457/roblox-game-feel` |
+| Install across your projects | `npx skills add guus6457/roblox-game-feel -g` |
 
-See the [Codex skills guide](https://developers.openai.com/codex/skills/) for details.
-
-</details>
+For a manual install, copy [SKILL.md](SKILL.md) into a folder named `roblox-game-feel` inside [your agent’s skills directory](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 
 ## What's included
 
