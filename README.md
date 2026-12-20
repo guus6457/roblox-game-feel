@@ -1,6 +1,8 @@
 # Roblox Game Feel
 
-An agent skill for making Roblox controls feel responsive, combat easier to read, and camera motion more comfortable.
+[View on skills.sh](https://skills.sh/guus6457/roblox-game-feel/roblox-game-feel) · [Quick start](#quick-start) · [Example review](#example-review) · [Read the skill](SKILL.md)
+
+**Does a hit feel weak, a button feel slow, or a camera shake make aiming harder?** Roblox Game Feel helps AI coding agents review Luau code and suggest small, testable improvements to Roblox Studio projects. It covers combat feedback, UI animation, sound design, visual effects and reduced motion.
 
 Use it with any [agent that supports skills](https://github.com/vercel-labs/skills/blob/main/docs/agents.md), share the instructions in an AI chat, or read [the design checklist](SKILL.md) yourself.
 
@@ -29,7 +31,18 @@ Suggest the smallest change that clarifies contact.
 Leave the movement physics alone.
 ```
 
-A useful review identifies the event that restores jumping, explains where the landing cue should play, and suggests a test on a moving platform. Try the same landing with sound muted. Can you still tell when you can jump again?
+### Example review
+
+For the landing prompt above, a review might look like this.
+
+> **What the player sees**
+> The boots touch down in the animation while the character can still be airborne. A dust puff at that instant makes it look safe to jump again.
+>
+> **Smallest change**
+> Trigger the dust puff and footstep when the movement controller confirms ground contact. If jumping has a separate cooldown, give jump readiness its own cue.
+>
+> **How to test it**
+> Land on a moving platform, then walk off a ledge without jumping. Repeat with sound muted. Can you tell when your next jump will work?
 
 ## More prompts to try
 
